@@ -1,6 +1,2 @@
-C
-B this is a devops lab
-
-C
-C
-int
+ this is a devops
+activities on git init
